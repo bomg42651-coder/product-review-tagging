@@ -1,0 +1,53 @@
+{
+  "Late Delivery": [
+    "late delivery",
+    "delayed",
+    "came late",
+    "delivered late",
+    "took too long",
+    "delay in delivery",
+    "shipping delayed"
+  ],
+  "Fast Delivery": [
+    "fast delivery",
+    "delivered quickly",
+    "arrived early",
+    "super fast delivery",
+    "quick delivery",
+    "fast shipping",
+    "came early",
+    "fast delivery too"
+  ],
+  "Battery Issue": [
+    "battery drains",
+    "battery draining",
+    "poor battery",
+    "bad battery",
+    "doesn't last",
+    "does not last",
+    "battery backup is poor",
+    "low battery backup",
+    "battery dies fast",
+    "heating and battery",
+    "not good battery"
+  ],
+  "Good Packaging": [
+    "good packaging",
+    "nice packaging",
+    "well packaged",
+    "safe packaging",
+    "proper packaging",
+    "secure packaging",
+    "bubble wrapped"
+  ],
+  "Bad Sound Quality": [
+    "bad sound quality",
+    "poor sound quality",
+    "terrible sound",
+    "low sound",
+    "sound is bad",
+    "audio quality is poor",
+    "distortion",
+    "cracking sound"
+  ]
+}
